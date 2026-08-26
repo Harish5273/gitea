@@ -223,7 +223,6 @@ Through this task, I learned:
 ##TASK1 to TASK2 changes
 
 -TASK1 port is 2000 now i change it into 3000 for TASK2
--TASK1 I mention the NOTES.md but now i change into NOTES_TAKS1.md
 
 ## Acknowlegdement
 
